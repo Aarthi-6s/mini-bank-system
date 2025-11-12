@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    /* === Core Setup === */
+    "target": "ES2020",                  
+    "module": "CommonJS",                
+    "rootDir": "./src",                  
+    "outDir": "./dist",                  
+    "strict": true,                      
+
+    /* === Node.js Compatibility === */
+    "esModuleInterop": true,             
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,                
+
+    /* === Optional for Debugging === */
+    "sourceMap": true
+  },
+  "include": ["src"]
+}
